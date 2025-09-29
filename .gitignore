@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dati e modelli pesanti
+data/
+*.h5
+*.ckpt
+*.npz
